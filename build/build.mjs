@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const BUILD_DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(BUILD_DIR, '..');
 const SITE = 'https://template.netcn.org';
-const ASSET = '20261207t4';
+const ASSET = '20261207t5';
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', p), 'utf8'));
 const categories = read('categories.json').categories;
 const templates = read('templates.json').templates;
@@ -74,7 +74,7 @@ function footer(lang) {
   const t = labels(lang);
   const links = t.nav.map(([href, k, text]) => `<a href="${href}" data-nc-to="${k}"${k === 'template' ? ' aria-current="page"' : ''}>${esc(text)}</a>`).join('');
   return `<footer class="nc-foot"><nav class="nc-foot-nav" aria-label="${isEn(lang) ? 'netcn sites' : 'netcn 站点'}">${links}</nav>
-<span class="nc-foot-note">© 2011–2026 netcn.org</span>
+<span class="nc-foot-note">CC BY 4.0 · netcn.org</span>
 <span class="tpl-foot-legal"><a href="${url(lang, 'license')}">${t.license}</a><a href="${url(lang, 'terms')}">${t.terms}</a><a href="${url(lang, 'privacy')}">${t.privacy}</a><a class="nc-foot-legal" href="https://netcn.org/disclaimer/">${isEn(lang) ? 'Disclaimer' : '免责声明'}</a></span>
 <span class="nc-foot-site">${isEn(lang) ? 'Free · local' : '免费 · 本地下载'}</span></footer>`;
 }
