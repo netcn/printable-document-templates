@@ -35,6 +35,16 @@ for (const t of templates) {
       if (f === 'pdf' && buf.slice(0, 5).toString() !== '%PDF-') errors.push(`${t.id}: invalid PDF ${rel}`);
       if (f === 'html' && !/<!doctype html>/i.test(buf.slice(0, 200).toString())) errors.push(`${t.id}: invalid HTML ${rel}`);
     }
+    const prevRel = path.join('assets', 'previews', `${t.slug}-${lang}.png`);
+    const prevFile = path.join(ROOT, prevRel);
+    if (!fs.existsSync(prevFile)) {
+      errors.push(`${t.id}: missing preview ${prevRel}（运行 node build/previews.mjs）`);
+    } else {
+      const size = fs.statSync(prevFile).size;
+      if (size < 5000) errors.push(`${t.id}: preview too small ${prevRel} (${size})`);
+      const buf = fs.readFileSync(prevFile);
+      if (buf.slice(1, 4).toString() !== 'PNG') errors.push(`${t.id}: invalid preview ${prevRel}`);
+    }
   }
 }
 for (const c of categories) {

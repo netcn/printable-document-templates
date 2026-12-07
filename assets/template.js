@@ -56,7 +56,7 @@
     list.innerHTML = rows.map(function (x) {
       var it = x.item;
       return '<a class="tpl-list-row" href="' + it.url[l] + '">' +
-        '<span class="tpl-file-ic">📄</span>' +
+        '<img class="tpl-list-shot" src="/assets/previews/' + it.slug + '-' + l + '.png" alt="" width="52" height="74" loading="lazy" decoding="async" onerror="this.remove()">' +
         '<span><b>' + esc(l === 'en' ? it.en : it.zh) + '</b><br><small>' + esc(l === 'en' ? it.desc.en : it.desc.zh) + '</small></span>' +
         '<small>' + (it.formats || []).join(' / ').toUpperCase() + '</small></a>';
     }).join('');

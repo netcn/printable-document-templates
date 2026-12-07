@@ -14,3 +14,8 @@
 
 ## 许可
 免费用于个人和商业项目；不得转售或再分发模板文件。
+
+## 法律
+使用条款: https://template.netcn.org/terms/
+隐私政策: https://template.netcn.org/privacy/
+许可: https://template.netcn.org/license/
