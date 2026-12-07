@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "id": "resume",
+      "slug": "resume",
+      "zh": "简历 / 求职",
+      "en": "Resume & Job",
+      "desc": { "zh": "简历、求职信、面试复盘与投递追踪。", "en": "Resumes, cover letters, interview reviews and job trackers." }
+    },
+    {
+      "id": "office",
+      "slug": "office",
+      "zh": "办公文档",
+      "en": "Office",
+      "desc": { "zh": "会议纪要、周报、项目计划与报价单。", "en": "Meeting notes, weekly reports, project plans and quotes." }
+    },
+    {
+      "id": "finance",
+      "slug": "finance",
+      "zh": "财务 / 预算",
+      "en": "Finance",
+      "desc": { "zh": "月度预算、记账与还款计划。", "en": "Monthly budgets, expense tracking and payoff plans." }
+    },
+    {
+      "id": "study",
+      "slug": "study",
+      "zh": "学习 / 计划",
+      "en": "Study",
+      "desc": { "zh": "课程表、笔记、复习计划与错题本。", "en": "Timetables, notes, revision plans and mistake logs." }
+    },
+    {
+      "id": "life",
+      "slug": "life",
+      "zh": "生活 / 清单",
+      "en": "Life",
+      "desc": { "zh": "搬家、旅行打包与日常清单。", "en": "Moving, packing and everyday checklists." }
+    }
+  ]
+}

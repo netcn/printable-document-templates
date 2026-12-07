@@ -1,0 +1,420 @@
+{
+  "templates": [
+    {
+      "id": "simple-resume",
+      "slug": "simple-resume",
+      "category": "resume",
+      "kind": "resume",
+      "zh": "简约简历",
+      "en": "Simple Resume",
+      "aliases": ["简历模板", "单页简历", "resume template", "ATS resume"],
+      "desc": {
+        "zh": "单页、ATS 友好的极简简历，突出经历、技能与成果。",
+        "en": "A clean one-page, ATS-friendly resume that puts experience, skills and results first."
+      },
+      "intro": {
+        "zh": "适合应届生、转行和通用岗位投递。版式简单、层级清楚，方便招聘系统读取；所有占位文字都可以直接替换。",
+        "en": "A simple, readable layout for graduates, career changers and general applications. The structure is easy for applicant tracking systems to parse, and every placeholder can be replaced."
+      },
+      "fields": [
+        { "zh": "姓名与联系方式", "en": "Name and contact details" },
+        { "zh": "一句话求职目标", "en": "One-line objective" },
+        { "zh": "工作 / 实习经历", "en": "Work or internship experience" },
+        { "zh": "教育背景", "en": "Education" },
+        { "zh": "技能与证书", "en": "Skills and certifications" }
+      ],
+      "contents": {
+        "zh": ["1 页 A4 版式", "姓名、联系方式、求职目标", "经历与教育模块", "技能与证书模块", "可打印 PDF + 可编辑 HTML"],
+        "en": ["One A4 page", "Name, contact and objective", "Experience and education blocks", "Skills and certifications", "Printable PDF + editable HTML"]
+      },
+      "steps": {
+        "zh": ["下载 PDF 直接打印，或打开 HTML 修改文字", "把占位内容替换成自己的经历", "按“动词 + 事情 + 结果”改写每一条经历", "导出 PDF，文件名用“姓名-岗位-简历”"],
+        "en": ["Download the PDF to print, or open the HTML to edit", "Replace every placeholder with your own details", "Rewrite each bullet as action + task + result", "Export a PDF named name-role-resume"]
+      },
+      "compatibility": {
+        "zh": "A4；PDF 可直接打印；HTML 可用浏览器打开后“打印为 PDF”。建议使用系统字体。",
+        "en": "A4; print the PDF directly, or open the HTML in a browser and print to PDF. System fonts recommended."
+      },
+      "faq": [
+        {
+          "q": { "zh": "这个简历模板适合 ATS 吗？", "en": "Is this resume ATS-friendly?" },
+          "a": { "zh": "版式是单栏、无表格、无图片，标题层级清楚，通常比多栏/图形化简历更容易被 ATS 读取。但最终仍取决于具体系统。", "en": "It uses a single column, no tables or images, and clear headings, which is usually easier for ATS software to parse. Results still depend on the specific system." }
+        },
+        {
+          "q": { "zh": "没有工作经验可以写什么？", "en": "What if I have no work experience?" },
+          "a": { "zh": "可以写课程项目、社团、志愿活动、实习和自学项目；重点写你做了什么、用了什么方法、结果如何。", "en": "Use coursework, clubs, volunteering, internships and self-directed projects. Focus on what you did, how you did it and the result." }
+        },
+        {
+          "q": { "zh": "可以改成两页吗？", "en": "Can I make it two pages?" },
+          "a": { "zh": "可以，但建议先压缩到一页；只有经历非常丰富或申请学术岗位时再用两页。", "en": "Yes, but try one page first. Use two pages only when you have substantial experience or are applying for academic roles." }
+        }
+      ],
+      "related": ["english-resume", "meeting-notes", "timetable"],
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "english-resume",
+      "slug": "english-resume",
+      "category": "resume",
+      "kind": "resume-en",
+      "zh": "英文简历",
+      "en": "English Resume",
+      "aliases": ["英文简历模板", "English resume template", "CV template"],
+      "desc": {
+        "zh": "面向海外岗位或外企的单页英文简历，动词开头、结果导向。",
+        "en": "A one-page English resume for international teams, with action-led bullets and results."
+      },
+      "intro": {
+        "zh": "适合外企、海外申请和英文面试。版式遵循常见英文简历习惯：联系方式、Summary、Experience、Education、Skills；不含照片、年龄、婚姻状况等敏感信息。",
+        "en": "For international companies and English-language applications. It follows common conventions: contact details, summary, experience, education and skills, without photos or sensitive personal details."
+      },
+      "fields": [
+        { "zh": "姓名与英文联系方式", "en": "Name and English contact details" },
+        { "zh": "Summary", "en": "Summary" },
+        { "zh": "Experience", "en": "Experience" },
+        { "zh": "Education", "en": "Education" },
+        { "zh": "Skills", "en": "Skills" }
+      ],
+      "contents": {
+        "zh": ["1 页 A4 / Letter 版式", "英文简历结构", "动词开头的经历示例", "技能与语言", "可打印 PDF + 可编辑 HTML"],
+        "en": ["One A4 / Letter page", "English resume structure", "Action-verb experience examples", "Skills and languages", "Printable PDF + editable HTML"]
+      },
+      "steps": {
+        "zh": ["选择 A4 或 Letter 打印", "替换姓名、联系方式、Summary", "每条经历用过去式动词开头", "量化结果，导出 PDF"],
+        "en": ["Choose A4 or Letter when printing", "Replace name, contact details and summary", "Start each bullet with a past-tense action verb", "Quantify results and export a PDF"]
+      },
+      "compatibility": {
+        "zh": "A4 / Letter；PDF 可直接打印；HTML 可在浏览器中编辑后打印。",
+        "en": "A4 / Letter; print the PDF directly, or edit the HTML in a browser and print."
+      },
+      "faq": [
+        {
+          "q": { "zh": "英文简历要放照片吗？", "en": "Should an English resume include a photo?" },
+          "a": { "zh": "多数欧美岗位不需要照片，放照片反而可能被视为不专业；除非招聘方明确要求。", "en": "Most US and European employers do not expect a photo and may view one as unnecessary. Include one only if explicitly requested." }
+        },
+        {
+          "q": { "zh": "A4 还是 Letter？", "en": "A4 or Letter?" },
+          "a": { "zh": "欧洲、亚洲多用 A4；美国和加拿大常用 Letter。投递前看招聘方所在地区。", "en": "A4 is common in Europe and Asia; Letter is standard in the US and Canada. Match the employer's region." }
+        },
+        {
+          "q": { "zh": "需要写年龄和婚姻状况吗？", "en": "Should I include age or marital status?" },
+          "a": { "zh": "通常不需要，很多地区也不允许以此筛选；把空间留给经历和技能。", "en": "Usually no. Many regions prohibit using these details in hiring. Spend the space on experience and skills." }
+        }
+      ],
+      "related": ["simple-resume", "packing-list", "timetable"],
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "meeting-notes",
+      "slug": "meeting-notes",
+      "category": "office",
+      "kind": "meeting",
+      "zh": "会议纪要",
+      "en": "Meeting Notes",
+      "aliases": ["会议记录", "meeting minutes", "会议模板"],
+      "desc": {
+        "zh": "一页记录会议目标、讨论、决定和行动项，会后可直接发送。",
+        "en": "One page for the goal, discussion, decisions and action items, ready to send after the meeting."
+      },
+      "intro": {
+        "zh": "适合周会、项目会和客户会。结构把“讨论”和“决定/行动项”分开，避免纪要变成流水账；每个行动项都有负责人和截止日期。",
+        "en": "For stand-ups, project meetings and client calls. The structure separates discussion from decisions and action items, so the notes stay useful and every action has an owner and due date."
+      },
+      "fields": [
+        { "zh": "会议主题与时间", "en": "Topic, date and time" },
+        { "zh": "参会人", "en": "Attendees" },
+        { "zh": "议程", "en": "Agenda" },
+        { "zh": "讨论要点", "en": "Discussion points" },
+        { "zh": "决定与行动项", "en": "Decisions and action items" }
+      ],
+      "contents": {
+        "zh": ["会议信息表头", "议程与讨论区", "决定记录", "行动项表格（负责人/截止日期/状态）", "PDF + HTML"],
+        "en": ["Meeting header", "Agenda and discussion areas", "Decision log", "Action items table (owner / due / status)", "PDF + HTML"]
+      },
+      "steps": {
+        "zh": ["会前填好主题、时间和议程", "会中只记决定、风险和行动项", "会后 5 分钟内补全负责人和截止日期", "导出 PDF 发到群里或邮件"],
+        "en": ["Fill in the topic, time and agenda before the meeting", "During the meeting, capture decisions, risks and actions", "Complete owners and due dates within five minutes after", "Export a PDF and share it with the team"]
+      },
+      "compatibility": {
+        "zh": "A4；PDF 可直接打印；HTML 可在浏览器中填写后打印。",
+        "en": "A4; print the PDF or fill in the HTML in a browser and print."
+      },
+      "faq": [
+        {
+          "q": { "zh": "纪要和会议记录有什么区别？", "en": "What is the difference between minutes and notes?" },
+          "a": { "zh": "纪要更强调决定、行动项和后续责任，不是逐字记录；本模板按纪要思路设计。", "en": "Minutes focus on decisions, actions and follow-up ownership rather than a verbatim transcript. This template follows that approach." }
+        },
+        {
+          "q": { "zh": "行动项要不要写状态？", "en": "Should action items include status?" },
+          "a": { "zh": "建议写“未开始/进行中/完成”，下次会议可以直接更新。", "en": "Yes. Use not started, in progress or done so the next meeting can update them quickly." }
+        },
+        {
+          "q": { "zh": "可以用于客户会议吗？", "en": "Can I use it for client meetings?" },
+          "a": { "zh": "可以；涉及报价、合同承诺时，建议会后让双方确认关键决定。", "en": "Yes. For pricing or contractual commitments, ask both sides to confirm the key decisions after the meeting." }
+        }
+      ],
+      "related": ["weekly-report", "monthly-budget", "timetable"],
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "weekly-report",
+      "slug": "weekly-report",
+      "category": "office",
+      "kind": "weekly",
+      "zh": "周报",
+      "en": "Weekly Report",
+      "aliases": ["工作周报", "weekly report template", "周报模板"],
+      "desc": {
+        "zh": "用“本周完成 / 下周计划 / 风险与需要支持”三块写清楚周报。",
+        "en": "A clear weekly report with three blocks: done this week, next week and risks or support needed."
+      },
+      "intro": {
+        "zh": "适合个人周报、团队同步和项目周会。模板把结果、计划和阻塞分开，避免只列任务不说进展；每项都留了结果和下一步的位置。",
+        "en": "For individual updates, team syncs and project meetings. It separates results, plans and blockers, with space for outcomes and next steps instead of a bare task list."
+      },
+      "fields": [
+        { "zh": "周期与负责人", "en": "Period and owner" },
+        { "zh": "本周完成", "en": "Completed this week" },
+        { "zh": "下周计划", "en": "Next week" },
+        { "zh": "风险与阻塞", "en": "Risks and blockers" },
+        { "zh": "需要支持", "en": "Support needed" }
+      ],
+      "contents": {
+        "zh": ["周报表头", "本周完成（结果导向）", "下周计划（可交付）", "风险/阻塞", "需要支持", "PDF + HTML"],
+        "en": ["Weekly header", "Completed (outcome-led)", "Next week (deliverables)", "Risks and blockers", "Support needed", "PDF + HTML"]
+      },
+      "steps": {
+        "zh": ["先写本周 3–5 个结果", "再写下周 3–5 个可交付", "标出真正阻塞的事项", "写清需要谁、在什么时候支持"],
+        "en": ["Start with 3–5 outcomes from this week", "Add 3–5 deliverables for next week", "Flag only real blockers", "Name who needs to help and by when"]
+      },
+      "compatibility": {
+        "zh": "A4；PDF 可直接打印；HTML 可在浏览器中编辑。",
+        "en": "A4; print the PDF or edit the HTML in a browser."
+      },
+      "faq": [
+        {
+          "q": { "zh": "周报写多少合适？", "en": "How long should a weekly report be?" },
+          "a": { "zh": "一页足够。写结果、计划和阻塞，不写过程流水账；细节放到链接里。", "en": "One page is enough: outcomes, plans and blockers. Put details in links rather than narrating every step." }
+        },
+        {
+          "q": { "zh": "没有完成计划怎么办？", "en": "What if I did not finish the plan?" },
+          "a": { "zh": "如实写进度、原因和下一步；不要用“进行中”掩盖没有进展。", "en": "State the progress, reason and next step honestly. Do not hide a lack of progress behind “in progress”." }
+        },
+        {
+          "q": { "zh": "需要写心情吗？", "en": "Should I include morale?" },
+          "a": { "zh": "可以简短写团队状态，但周报重点是结果、计划和风险。", "en": "A brief team-morale note is fine, but keep the focus on results, plans and risks." }
+        }
+      ],
+      "related": ["meeting-notes", "monthly-budget", "timetable"],
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "monthly-budget",
+      "slug": "monthly-budget",
+      "category": "finance",
+      "kind": "budget",
+      "zh": "月度预算",
+      "en": "Monthly Budget",
+      "aliases": ["预算表", "monthly budget template", "家庭预算"],
+      "desc": {
+        "zh": "按月记录收入、固定支出、可变支出和结余，一眼看清钱花在哪。",
+        "en": "Track income, fixed costs, variable spending and what is left, month by month."
+      },
+      "intro": {
+        "zh": "适合个人或家庭做月度预算。模板分成收入、固定支出、可变支出、储蓄/投资四组；每一行有预算、实际和差额，底部自动汇总思路清楚。",
+        "en": "For personal or household budgeting. It groups income, fixed costs, variable spending and savings/investments, with budget, actual and difference columns and a clear summary at the bottom."
+      },
+      "fields": [
+        { "zh": "月份", "en": "Month" },
+        { "zh": "收入项目", "en": "Income items" },
+        { "zh": "固定支出", "en": "Fixed costs" },
+        { "zh": "可变支出", "en": "Variable spending" },
+        { "zh": "储蓄 / 投资", "en": "Savings / investments" }
+      ],
+      "contents": {
+        "zh": ["月度预算表", "收入/固定/可变/储蓄四组", "预算 vs 实际 vs 差额", "结余汇总", "PDF + HTML"],
+        "en": ["Monthly budget sheet", "Income, fixed, variable and savings groups", "Budget vs actual vs difference", "Balance summary", "PDF + HTML"]
+      },
+      "steps": {
+        "zh": ["先填收入和固定支出", "再填可变支出的预算", "月末补实际金额", "看差额，调整下月预算"],
+        "en": ["Fill in income and fixed costs first", "Set budgets for variable spending", "Add actual amounts at month end", "Review differences and adjust next month"]
+      },
+      "compatibility": {
+        "zh": "A4；PDF 可打印；HTML 可在浏览器中填写后打印。",
+        "en": "A4; print the PDF or fill in the HTML in a browser and print."
+      },
+      "faq": [
+        {
+          "q": { "zh": "预算和实际差多少算正常？", "en": "How much variance is normal?" },
+          "a": { "zh": "没有统一标准；重点是看连续几个月的趋势，以及差额是否来自可调整的项目。", "en": "There is no universal number. Look at the trend over several months and whether the gap comes from adjustable categories." }
+        },
+        {
+          "q": { "zh": "要不要把储蓄算成支出？", "en": "Should savings count as an expense?" },
+          "a": { "zh": "建议单独一组，先储蓄后消费；这样不会把储蓄当成“剩下多少”。", "en": "Keep savings in its own group and pay it first, so it is not simply whatever is left over." }
+        },
+        {
+          "q": { "zh": "适合家庭共同使用吗？", "en": "Can a household share it?" },
+          "a": { "zh": "可以；建议按人或按账户增加一列，避免重复计算。", "en": "Yes. Add a column for person or account to avoid double counting." }
+        }
+      ],
+      "related": ["weekly-report", "moving-checklist", "packing-list"],
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "timetable",
+      "slug": "timetable",
+      "category": "study",
+      "kind": "timetable",
+      "zh": "课程表",
+      "en": "Class Timetable",
+      "aliases": ["课程表模板", "class schedule", "weekly timetable"],
+      "desc": {
+        "zh": "一周七天的课程表，支持时间段、课程名、教室和备注。",
+        "en": "A seven-day timetable with time slots, course names, rooms and notes."
+      },
+      "intro": {
+        "zh": "适合学生、培训机构和自学计划。横向是一周七天，纵向是时间段；可以打印后手写，也可以在 HTML 里直接改文字。",
+        "en": "For students, training schedules and self-study plans. Days run across the top and time slots down the side; print it blank or edit the HTML directly."
+      },
+      "fields": [
+        { "zh": "时间段", "en": "Time slot" },
+        { "zh": "周一至周日", "en": "Monday to Sunday" },
+        { "zh": "课程名", "en": "Course name" },
+        { "zh": "教室 / 地点", "en": "Room / location" },
+        { "zh": "备注", "en": "Notes" }
+      ],
+      "contents": {
+        "zh": ["一周七天课程表", "上午/下午/晚上时间段", "课程、教室、备注", "A4 横向打印", "PDF + HTML"],
+        "en": ["Seven-day timetable", "Morning, afternoon and evening slots", "Course, room and notes", "A4 landscape print", "PDF + HTML"]
+      },
+      "steps": {
+        "zh": ["先填固定课程", "再填自习、社团和通勤", "用颜色或符号标出重点", "打印贴在书桌前"],
+        "en": ["Add fixed classes first", "Then add study, clubs and commute", "Mark priorities with colors or symbols", "Print it for your desk"]
+      },
+      "compatibility": {
+        "zh": "A4 横向；PDF 可直接打印；HTML 可在浏览器中编辑。",
+        "en": "A4 landscape; print the PDF or edit the HTML in a browser."
+      },
+      "faq": [
+        {
+          "q": { "zh": "可以只排周一到周五吗？", "en": "Can I use weekdays only?" },
+          "a": { "zh": "可以，把周末两列留空或删掉即可；打印前在 HTML 里调整。", "en": "Yes. Leave the weekend columns blank or remove them in the HTML before printing." }
+        },
+        {
+          "q": { "zh": "适合大学课程吗？", "en": "Is it suitable for university courses?" },
+          "a": { "zh": "适合；大学课程时间跨度大，可以在时间段里写具体时间。", "en": "Yes. University schedules vary widely, so write exact times inside the slots." }
+        },
+        {
+          "q": { "zh": "可以当自学计划表吗？", "en": "Can I use it as a study plan?" },
+          "a": { "zh": "可以；把课程名换成学习主题，备注里写目标和材料。", "en": "Yes. Replace course names with study topics and use notes for goals and materials." }
+        }
+      ],
+      "related": ["simple-resume", "meeting-notes", "weekly-report"],
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "moving-checklist",
+      "slug": "moving-checklist",
+      "category": "life",
+      "kind": "moving",
+      "zh": "搬家清单",
+      "en": "Moving Checklist",
+      "aliases": ["搬家清单模板", "moving checklist", "搬家准备"],
+      "desc": {
+        "zh": "从搬家前四周到入住后一周的清单，按时间分组，避免漏事。",
+        "en": "A checklist grouped by time, from four weeks before moving to one week after."
+      },
+      "intro": {
+        "zh": "适合租房搬家、换城市和家庭搬迁。清单按“提前四周 / 一周 / 当天 / 入住后”分组，包含地址变更、水电网络、打包和清洁。",
+        "en": "For renting, relocating and family moves. It is grouped into four weeks before, one week before, moving day and after moving, covering address changes, utilities, packing and cleaning."
+      },
+      "fields": [
+        { "zh": "搬家日期", "en": "Moving date" },
+        { "zh": "新旧地址", "en": "Old and new address" },
+        { "zh": "搬家前任务", "en": "Before moving" },
+        { "zh": "当天任务", "en": "Moving day" },
+        { "zh": "入住后任务", "en": "After moving" }
+      ],
+      "contents": {
+        "zh": ["搬家前四周清单", "搬家前一周清单", "搬家当天清单", "入住后一周清单", "PDF + HTML"],
+        "en": ["Four weeks before", "One week before", "Moving day", "One week after", "PDF + HTML"]
+      },
+      "steps": {
+        "zh": ["先填搬家日期", "按时间顺序勾选任务", "把地址变更、水电网络单独标记", "搬完后检查押金、清洁和损坏"],
+        "en": ["Set the moving date", "Work through the checklist in time order", "Flag address changes, utilities and internet separately", "After moving, check deposit, cleaning and damage"]
+      },
+      "compatibility": {
+        "zh": "A4；PDF 可直接打印；HTML 可在浏览器中编辑。",
+        "en": "A4; print the PDF or edit the HTML in a browser."
+      },
+      "faq": [
+        {
+          "q": { "zh": "提前多久开始准备？", "en": "How early should I start?" },
+          "a": { "zh": "建议至少提前四周；如果跨城市或带家具，提前六到八周更稳。", "en": "At least four weeks; six to eight weeks for a cross-city move or furniture." }
+        },
+        {
+          "q": { "zh": "需要保留哪些单据？", "en": "Which documents should I keep?" },
+          "a": { "zh": "租房合同、押金收据、水电过户、搬家报价和损坏照片都建议保留。", "en": "Keep the lease, deposit receipt, utility transfer records, moving quotes and photos of damage." }
+        },
+        {
+          "q": { "zh": "可以用于公司搬迁吗？", "en": "Can I use it for an office move?" },
+          "a": { "zh": "可以；建议增加 IT 设备、门禁、客户通知和合同地址变更几项。", "en": "Yes. Add IT equipment, access control, client notices and contract address changes." }
+        }
+      ],
+      "related": ["packing-list", "monthly-budget", "weekly-report"],
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "packing-list",
+      "slug": "packing-list",
+      "category": "life",
+      "kind": "packing",
+      "zh": "旅行打包清单",
+      "en": "Packing List",
+      "aliases": ["行李清单", "packing list template", "旅行清单"],
+      "desc": {
+        "zh": "按证件、衣物、电子、洗护和随身分组，出发前逐项勾选。",
+        "en": "Grouped by documents, clothing, electronics, toiletries and carry-on, with checkboxes."
+      },
+      "intro": {
+        "zh": "适合短途和长途旅行。清单分成随身、证件、衣物、电子、洗护和药品；可以按天气和行程增删，打印后逐项勾选。",
+        "en": "For short trips and long journeys. It covers carry-on, documents, clothing, electronics, toiletries and medicine; edit for weather and itinerary, then check items off."
+      },
+      "fields": [
+        { "zh": "目的地与天数", "en": "Destination and days" },
+        { "zh": "证件与票据", "en": "Documents and tickets" },
+        { "zh": "衣物", "en": "Clothing" },
+        { "zh": "电子设备", "en": "Electronics" },
+        { "zh": "洗护与药品", "en": "Toiletries and medicine" }
+      ],
+      "contents": {
+        "zh": ["随身包清单", "证件/票据清单", "衣物清单", "电子/充电清单", "洗护/药品清单", "PDF + HTML"],
+        "en": ["Carry-on list", "Documents and tickets", "Clothing", "Electronics and chargers", "Toiletries and medicine", "PDF + HTML"]
+      },
+      "steps": {
+        "zh": ["先填目的地和天数", "按天气删减衣物", "把证件和充电器放随身包", "出发前 24 小时逐项勾选"],
+        "en": ["Add destination and trip length", "Adjust clothing for the weather", "Keep documents and chargers in your carry-on", "Check every item 24 hours before departure"]
+      },
+      "compatibility": {
+        "zh": "A4；PDF 可直接打印；HTML 可在浏览器中编辑。",
+        "en": "A4; print the PDF or edit the HTML in a browser."
+      },
+      "faq": [
+        {
+          "q": { "zh": "短途旅行也要用清单吗？", "en": "Do I need a list for a short trip?" },
+          "a": { "zh": "两三天也可以用简化版，重点检查证件、充电器和常用药。", "en": "Even for two or three days, use a shortened version focusing on documents, chargers and medicine." }
+        },
+        {
+          "q": { "zh": "液体能带上飞机吗？", "en": "Can I take liquids on the plane?" },
+          "a": { "zh": "随身液体通常有容量限制，具体以航空公司/机场规定为准；大瓶洗护建议托运。", "en": "Carry-on liquids are usually limited; check the airline and airport rules. Check larger bottles." }
+        },
+        {
+          "q": { "zh": "可以用于家庭出行吗？", "en": "Can I use it for a family trip?" },
+          "a": { "zh": "可以；按人复制清单，儿童药品和证件单独列一栏。", "en": "Yes. Duplicate it per person and add a separate section for children's medicine and documents." }
+        }
+      ],
+      "related": ["moving-checklist", "monthly-budget", "timetable"],
+      "updated": "2026-12-07"
+    }
+  ]
+}

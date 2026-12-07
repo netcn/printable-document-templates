@@ -1,0 +1,16 @@
+# netcn 模板 / netcn Templates
+
+> 免费、免登录、可直接下载的原创模板库；中英双语，PDF + HTML。
+
+## 模板
+- 简约简历 / Simple Resume: https://template.netcn.org/t/simple-resume/
+- 英文简历 / English Resume: https://template.netcn.org/t/english-resume/
+- 会议纪要 / Meeting Notes: https://template.netcn.org/t/meeting-notes/
+- 周报 / Weekly Report: https://template.netcn.org/t/weekly-report/
+- 月度预算 / Monthly Budget: https://template.netcn.org/t/monthly-budget/
+- 课程表 / Class Timetable: https://template.netcn.org/t/timetable/
+- 搬家清单 / Moving Checklist: https://template.netcn.org/t/moving-checklist/
+- 旅行打包清单 / Packing List: https://template.netcn.org/t/packing-list/
+
+## 许可
+免费用于个人和商业项目；不得转售或再分发模板文件。
