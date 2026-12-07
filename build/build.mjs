@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const BUILD_DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(BUILD_DIR, '..');
 const SITE = 'https://template.netcn.org';
-const ASSET = '20261207t3';
+const ASSET = '20261207t4';
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', p), 'utf8'));
 const categories = read('categories.json').categories;
 const templates = read('templates.json').templates;
@@ -324,7 +324,7 @@ function licensePage(lang) {
 <div class="tpl-panel tpl-prose"><h2>${isEn(lang) ? 'You may' : '你可以'}</h2><ul><li>${isEn(lang) ? 'Use the templates for personal or commercial projects.' : '把模板用于个人或商业项目。'}</li><li>${isEn(lang) ? 'Edit, remix and build derivative works.' : '修改、混编和创作衍生作品。'}</li><li>${isEn(lang) ? 'Redistribute and share the templates or derivatives, including commercially.' : '再分发和分享模板或衍生作品，包括商业用途。'}</li><li>${isEn(lang) ? 'Print and share the finished documents.' : '打印和分享完成后的文档。'}</li></ul>
 <h2>${isEn(lang) ? 'You must' : '你必须'}</h2><ul><li>${isEn(lang) ? 'Credit netcn.org with a visible link to https://template.netcn.org/.' : '以可见方式署名 netcn.org，并链接 https://template.netcn.org/。'}</li><li>${isEn(lang) ? 'Link to the CC BY 4.0 license and keep the attribution notice.' : '链接 CC BY 4.0 许可，并保留署名声明。'}</li><li>${isEn(lang) ? 'Indicate whether you changed the template.' : '说明你是否修改了模板。'}</li><li>${isEn(lang) ? 'Keep the original design attribution; do not claim the original template design as your own.' : '保留原始设计署名，不得声称原始模板设计是你原创。'}</li></ul>
 <h2>${isEn(lang) ? 'You may not' : '你不可以'}</h2><ul><li>${isEn(lang) ? 'Use the netcn name or logo to endorse a product; trademark rights are not granted.' : '用 netcn 名称或标识为产品背书；本许可不授予商标权。'}</li><li>${isEn(lang) ? 'Remove attribution or misrepresent the origin of the templates.' : '移除署名或歪曲模板来源。'}</li></ul>
-<h2>${isEn(lang) ? 'License' : '许可协议'}</h2><p>${isEn(lang) ? 'Templates, data and preview images are licensed under ' : '模板、数据和预览图采用 '}<a href="https://creativecommons.org/licenses/by/4.0/" rel="license">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>${isEn(lang) ? '. Build scripts and source code are MIT licensed.' : '。构建脚本和源代码采用 MIT 许可。'}</p>
+<h2>${isEn(lang) ? 'License' : '许可协议'}</h2><p>${isEn(lang) ? 'All original material on this site — templates, data, preview images, page text and source code — is licensed under ' : '本站的全部原创内容——模板、数据、预览图、页面文字与源代码——均采用 '}<a href="https://creativecommons.org/licenses/by/4.0/" rel="license">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>${isEn(lang) ? '.' : '。'}</p>
 <p><b>${isEn(lang) ? 'Attribution example' : '署名示例'}:</b> ${isEn(lang) ? '“Based on netcn Templates (https://template.netcn.org/), licensed under CC BY 4.0. Changes were made.”' : '“基于 netcn 模板（https://template.netcn.org/），采用 CC BY 4.0 许可。已作修改。”'}</p>
 <h2>${isEn(lang) ? 'No professional advice' : '不构成专业建议'}</h2><p>${isEn(lang) ? 'Templates are general-purpose documents, not legal, tax, medical or financial advice.' : '模板是通用文档，不构成法律、税务、医疗或财务建议。'}</p>
 <h2>${isEn(lang) ? 'Privacy' : '隐私'}</h2><p>${isEn(lang) ? 'No account, no uploads, no email gate. Downloads are static files.' : '不需要账号、不上传文件、不要求邮箱；下载的是静态文件。'}</p>
@@ -347,8 +347,8 @@ function termsPage(lang) {
       `<p>netcn Templates (template.netcn.org) is a free, no-signup library of static templates. We do not require an account, collect email addresses, or accept user file uploads.</p><p>By accessing or using this site, you confirm that you have read, understood and agree to these terms. If you do not agree, please stop using the site.</p>`
     )],
     [T('二、模板许可', '2. Template license'), T(
-      `<p>模板、数据和预览图以 Creative Commons Attribution 4.0 International（CC BY 4.0）发布：你可以免费用于个人和商业项目，也可以修改、再分发和创作衍生作品，但必须署名 netcn.org、链接 https://template.netcn.org/ 和 CC BY 4.0 许可，并说明是否修改。不得使用 netcn 名称或标识为产品背书，不得移除署名或声称原始设计是你原创。完整说明见<a href="${url(lang, 'license')}">许可页</a>。</p><p>如果你将模板用于客户项目，你仍需对最终文档的内容、合法性和准确性负责。</p>`,
-      `<p>Templates, data and preview images are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): you may use them for personal and commercial projects, modify them, redistribute them and build derivative works, provided you credit netcn.org, link to https://template.netcn.org/ and the CC BY 4.0 license, and indicate whether changes were made. You may not use the netcn name or logo to endorse a product, remove attribution, or claim the original design as your own. See the <a href="${url(lang, 'license')}">license page</a> for details.</p><p>If you use a template in client work, you remain responsible for the content, legality and accuracy of the final document.</p>`
+      `<p>本站的模板、数据、预览图、页面文字与源代码以 Creative Commons Attribution 4.0 International（CC BY 4.0）发布：你可以免费用于个人和商业项目，也可以修改、转售、再分发和创作衍生作品，但必须署名 netcn.org、链接 https://template.netcn.org/ 和 CC BY 4.0 许可，并说明是否修改。不得使用 netcn 名称或标识为产品背书，不得移除署名或声称原始设计是你原创。完整说明见<a href="${url(lang, 'license')}">许可页</a>。</p><p>如果你将模板用于客户项目，你仍需对最终文档的内容、合法性和准确性负责。</p>`,
+      `<p>All original material on this site — templates, data, preview images, page text and source code — is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): you may use it for personal and commercial projects, modify it, sell it, redistribute it and build derivative works, provided you credit netcn.org, link to https://template.netcn.org/ and the CC BY 4.0 license, and indicate whether changes were made. You may not use the netcn name or logo to endorse a product, remove attribution, or claim the original design as your own. See the <a href="${url(lang, 'license')}">license page</a> for details.</p><p>If you use a template in client work, you remain responsible for the content, legality and accuracy of the final document.</p>`
     )],
     [T('三、用户责任', '3. Your responsibilities'), T(
       `<p>你应在使用前检查并修改模板中的占位内容、数字、日期、联系方式、条款和格式，确保最终文档真实、准确、完整，并符合适用的法律、法规、行业规范和第三方要求。</p><p>不得利用本站或模板从事违法、欺诈、虚假招聘、伪造证件、侵犯他人权益或其他不当行为。因你修改、发布、提交或使用最终文档产生的责任，由你自行承担。</p>`,
@@ -492,7 +492,7 @@ for (const lang of ['zh', 'en']) {
 const today = '2026-12-07';
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
-write('llms.txt', `# netcn 模板 / netcn Templates\n\n> 免费、免登录、可直接下载的原创模板库；中英双语，PDF + HTML。\n\n## 模板\n${templates.map((t) => `- ${L(t, 'zh')} / ${L(t, 'en')}: ${SITE}${url('zh', 't/' + t.slug)}`).join('\n')}\n\n## 许可\n模板、数据和预览图采用 CC BY 4.0：可免费商用、可修改和再分发，但必须署名 netcn.org 并链接许可。\n\n## 法律\n使用条款: ${SITE}/terms/\n隐私政策: ${SITE}/privacy/\n许可: ${SITE}/license/\n`);
+write('llms.txt', `# netcn 模板 / netcn Templates\n\n> 免费、免登录、可直接下载的原创模板库；中英双语，PDF + HTML。\n\n## 模板\n${templates.map((t) => `- ${L(t, 'zh')} / ${L(t, 'en')}: ${SITE}${url('zh', 't/' + t.slug)}`).join('\n')}\n\n## 许可\n模板、数据、预览图与源代码均采用 CC BY 4.0：可免费商用、可修改和再分发，但必须署名 netcn.org 并链接许可。\n\n## 法律\n使用条款: ${SITE}/terms/\n隐私政策: ${SITE}/privacy/\n许可: ${SITE}/license/\n`);
 
 /* PWA */
 write('manifest.webmanifest', JSON.stringify({

@@ -13,7 +13,7 @@
 - 旅行打包清单 / Packing List: https://template.netcn.org/t/packing-list/
 
 ## 许可
-模板、数据和预览图采用 CC BY 4.0：可免费商用、可修改和再分发，但必须署名 netcn.org 并链接许可。
+模板、数据、预览图与源代码均采用 CC BY 4.0：可免费商用、可修改和再分发，但必须署名 netcn.org 并链接许可。
 
 ## 法律
 使用条款: https://template.netcn.org/terms/

@@ -28,13 +28,9 @@ there is no signup, email gate or upload.
 
 ## License
 
-- Content and templates (data, PDF/HTML templates, preview images, text):
-  CC BY 4.0.
-- Code (HTML/CSS/JS, build scripts): MIT.
+- Content and templates (data, PDF/HTML templates, preview images, text) and
+  code (HTML/CSS/JS, build scripts): CC BY 4.0.
 
 Commercial use, modification and redistribution are allowed with credit to
 **netcn.org**, a link to <https://template.netcn.org/> and the CC BY 4.0
 license. See `LICENSING.md` and `LICENSE.txt`.
-
-Open-source entry point:
-<https://github.com/netcn/open-web-tools-templates>
