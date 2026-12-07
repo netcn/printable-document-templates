@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const BUILD_DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(BUILD_DIR, '..');
 const SITE = 'https://template.netcn.org';
-const ASSET = '20261207t2';
+const ASSET = '20261207t3';
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', p), 'utf8'));
 const categories = read('categories.json').categories;
 const templates = read('templates.json').templates;
@@ -255,7 +255,7 @@ function homePage(lang) {
 <section class="tpl-section"><div class="tpl-section-head"><div><h2>${isEn(lang) ? 'Popular templates' : '热门模板'}</h2><p>${isEn(lang) ? 'Direct downloads, no email required.' : '直接下载，不需要邮箱。'}</p></div><a href="${url(lang, 'templates')}">${isEn(lang) ? 'View all →' : '查看全部 →'}</a></div><div class="tpl-grid">${featured.map((x) => tplCard(x, lang)).join('')}</div></section>
 <section class="tpl-section"><div class="tpl-section-head"><div><h2>${isEn(lang) ? 'How it works' : '怎么用'}</h2><p>${isEn(lang) ? 'Three steps, no account.' : '三步完成，不需要账号。'}</p></div></div><div class="tpl-cats"><div class="tpl-cat"><b>01 · ${isEn(lang) ? 'Pick' : '选模板'}</b><span>${isEn(lang) ? 'Choose a template and preview it in the browser.' : '选一个模板，在浏览器里先预览。'}</span></div><div class="tpl-cat"><b>02 · ${isEn(lang) ? 'Download' : '下载'}</b><span>${isEn(lang) ? 'Download PDF or editable HTML directly.' : '直接下载 PDF 或可编辑 HTML。'}</span></div><div class="tpl-cat"><b>03 · ${isEn(lang) ? 'Make it yours' : '改成你的'}</b><span>${isEn(lang) ? 'Replace placeholders and print or share.' : '替换占位内容，打印或分享。'}</span></div></div></section>
 <section class="tpl-section"><div class="tpl-section-head"><div><h2>${isEn(lang) ? 'Questions' : '常见问题'}</h2></div></div>${faqBlock([
-    { q: { zh: '真的免费吗？', en: 'Is it really free?' }, a: { zh: '是。模板可免费用于个人和商业项目；不要转售或再分发模板文件。', en: 'Yes. Templates are free for personal and commercial use. Do not resell or redistribute the files.' } },
+    { q: { zh: '真的免费吗？', en: 'Is it really free?' }, a: { zh: '是。模板以 CC BY 4.0 发布，可免费用于个人和商业项目，也可以修改和再分发；但必须署名 netcn.org、链接许可，并说明是否修改。', en: 'Yes. Templates are licensed under CC BY 4.0: free for personal and commercial use, and you may modify and redistribute them with attribution, a link to the license, and an indication of changes.' } },
     { q: { zh: '需要注册或登录吗？', en: 'Do I need an account?' }, a: { zh: '不需要。下载是直接链接，不收集邮箱，也不需要上传任何文件。', en: 'No. Downloads are direct links. We do not collect email addresses or ask you to upload files.' } },
     { q: { zh: '可以编辑吗？', en: 'Can I edit them?' }, a: { zh: '可以。HTML 版可以直接在浏览器或编辑器里修改；PDF 适合直接打印。', en: 'Yes. Edit the HTML in a browser or editor; the PDF is ready to print.' } },
     { q: { zh: '为什么现在只有 PDF 和 HTML？', en: 'Why only PDF and HTML for now?' }, a: { zh: '首版先保证文件真实可用；DOCX/XLSX 会在后续批次补齐。', en: 'The first release focuses on files that work everywhere. DOCX/XLSX will follow in later batches.' } }
@@ -306,7 +306,7 @@ function detailPage(t, lang) {
 <section class="tpl-section"><div class="tpl-prose"><h2>${isEn(lang) ? 'How to use' : '使用步骤'}</h2><ol>${L(t.steps, lang).map((x) => `<li>${esc(x)}</li>`).join('')}</ol><h3>${isEn(lang) ? 'Compatibility' : '兼容性'}</h3><p>${esc(L(t.compatibility, lang))}</p></div></section>
 <section class="tpl-section"><div class="tpl-prose"><h2>${isEn(lang) ? 'FAQ' : '常见问题'}</h2>${faqBlock(t.faq, lang)}</div></section>
 <section class="tpl-section"><div class="tpl-section-head"><div><h2>${T.related}</h2></div></div><div class="tpl-grid">${t.related.map((id) => TPL[id]).filter(Boolean).map((x) => tplCard(x, lang)).join('')}</div></section>
-<section class="tpl-section"><p class="tpl-note">${isEn(lang) ? 'License: free for personal and commercial use. Do not resell or redistribute the files. ' : '许可：可免费用于个人和商业项目；不得转售或再分发模板文件。'}<a href="${url(lang, 'license')}">${isEn(lang) ? 'Read the license' : '查看许可'}</a>${isEn(lang) ? ' · ' : ' · '}<a href="${url(lang, 'terms')}">${isEn(lang) ? 'Terms' : '使用条款'}</a>${isEn(lang) ? ' · ' : ' · '}<a href="${url(lang, 'privacy')}">${isEn(lang) ? 'Privacy' : '隐私政策'}</a></p></section>` + foot(lang);
+<section class="tpl-section"><p class="tpl-note">${isEn(lang) ? 'License: CC BY 4.0. Free for personal and commercial use; you may modify and redistribute with credit to netcn.org and a link to the license. ' : '许可：CC BY 4.0。可免费用于个人和商业项目；可修改和再分发，但必须署名 netcn.org 并链接许可。'}<a href="${url(lang, 'license')}">${isEn(lang) ? 'Read the license' : '查看许可'}</a>${isEn(lang) ? ' · ' : ' · '}<a href="${url(lang, 'terms')}">${isEn(lang) ? 'Terms' : '使用条款'}</a>${isEn(lang) ? ' · ' : ' · '}<a href="${url(lang, 'privacy')}">${isEn(lang) ? 'Privacy' : '隐私政策'}</a></p></section>` + foot(lang);
 }
 function searchPage(lang) {
   const t = labels(lang);
@@ -320,9 +320,12 @@ function licensePage(lang) {
   const t = labels(lang);
   return head(lang, 'license', isEn(lang) ? 'License · netcn Templates' : '许可 · netcn 模板', isEn(lang) ? 'How you may use netcn templates.' : 'netcn 模板的使用范围。', []) +
     crumbs(lang, [['', t.home], ['license', t.license]]) +
-    `<div class="tpl-license"><div class="tpl-detail-head"><h1>${t.license}</h1><p>${isEn(lang) ? 'Free for personal and commercial use, with a few limits.' : '可免费用于个人和商业项目，但有几条限制。'}</p></div>
-<div class="tpl-panel tpl-prose"><h2>${isEn(lang) ? 'You may' : '你可以'}</h2><ul><li>${isEn(lang) ? 'Use the templates for personal or commercial projects.' : '把模板用于个人或商业项目。'}</li><li>${isEn(lang) ? 'Edit the text, layout and colors.' : '修改文字、版式和颜色。'}</li><li>${isEn(lang) ? 'Print and share the finished documents.' : '打印和分享完成后的文档。'}</li></ul>
-<h2>${isEn(lang) ? 'You may not' : '你不可以'}</h2><ul><li>${isEn(lang) ? 'Resell or redistribute the template files as templates.' : '转售或再分发模板文件本身。'}</li><li>${isEn(lang) ? 'Claim the original template design as your own.' : '声称原始模板设计是你原创。'}</li><li>${isEn(lang) ? 'Use the netcn name or logo to endorse a product.' : '用 netcn 名称或标识为产品背书。'}</li></ul>
+    `<div class="tpl-license"><div class="tpl-detail-head"><h1>${t.license}</h1><p>${isEn(lang) ? 'Free for personal and commercial use, including modifications and redistribution, with attribution.' : '可免费用于个人和商业项目，也允许修改和再分发，但必须署名。'}</p></div>
+<div class="tpl-panel tpl-prose"><h2>${isEn(lang) ? 'You may' : '你可以'}</h2><ul><li>${isEn(lang) ? 'Use the templates for personal or commercial projects.' : '把模板用于个人或商业项目。'}</li><li>${isEn(lang) ? 'Edit, remix and build derivative works.' : '修改、混编和创作衍生作品。'}</li><li>${isEn(lang) ? 'Redistribute and share the templates or derivatives, including commercially.' : '再分发和分享模板或衍生作品，包括商业用途。'}</li><li>${isEn(lang) ? 'Print and share the finished documents.' : '打印和分享完成后的文档。'}</li></ul>
+<h2>${isEn(lang) ? 'You must' : '你必须'}</h2><ul><li>${isEn(lang) ? 'Credit netcn.org with a visible link to https://template.netcn.org/.' : '以可见方式署名 netcn.org，并链接 https://template.netcn.org/。'}</li><li>${isEn(lang) ? 'Link to the CC BY 4.0 license and keep the attribution notice.' : '链接 CC BY 4.0 许可，并保留署名声明。'}</li><li>${isEn(lang) ? 'Indicate whether you changed the template.' : '说明你是否修改了模板。'}</li><li>${isEn(lang) ? 'Keep the original design attribution; do not claim the original template design as your own.' : '保留原始设计署名，不得声称原始模板设计是你原创。'}</li></ul>
+<h2>${isEn(lang) ? 'You may not' : '你不可以'}</h2><ul><li>${isEn(lang) ? 'Use the netcn name or logo to endorse a product; trademark rights are not granted.' : '用 netcn 名称或标识为产品背书；本许可不授予商标权。'}</li><li>${isEn(lang) ? 'Remove attribution or misrepresent the origin of the templates.' : '移除署名或歪曲模板来源。'}</li></ul>
+<h2>${isEn(lang) ? 'License' : '许可协议'}</h2><p>${isEn(lang) ? 'Templates, data and preview images are licensed under ' : '模板、数据和预览图采用 '}<a href="https://creativecommons.org/licenses/by/4.0/" rel="license">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>${isEn(lang) ? '. Build scripts and source code are MIT licensed.' : '。构建脚本和源代码采用 MIT 许可。'}</p>
+<p><b>${isEn(lang) ? 'Attribution example' : '署名示例'}:</b> ${isEn(lang) ? '“Based on netcn Templates (https://template.netcn.org/), licensed under CC BY 4.0. Changes were made.”' : '“基于 netcn 模板（https://template.netcn.org/），采用 CC BY 4.0 许可。已作修改。”'}</p>
 <h2>${isEn(lang) ? 'No professional advice' : '不构成专业建议'}</h2><p>${isEn(lang) ? 'Templates are general-purpose documents, not legal, tax, medical or financial advice.' : '模板是通用文档，不构成法律、税务、医疗或财务建议。'}</p>
 <h2>${isEn(lang) ? 'Privacy' : '隐私'}</h2><p>${isEn(lang) ? 'No account, no uploads, no email gate. Downloads are static files.' : '不需要账号、不上传文件、不要求邮箱；下载的是静态文件。'}</p>
 <h2>${isEn(lang) ? 'Terms and privacy' : '条款与隐私'}</h2><p>${isEn(lang) ? 'Use of the templates is also subject to our ' : '使用模板还受我们的 '}<a href="${url(lang, 'terms')}">${isEn(lang) ? 'Terms of use' : '使用条款'}</a>${isEn(lang) ? ' and ' : ' 与 '}<a href="${url(lang, 'privacy')}">${isEn(lang) ? 'Privacy policy' : '隐私政策'}</a>${isEn(lang) ? '.' : ' 约束。'}</p></div></div>` + foot(lang);
@@ -344,8 +347,8 @@ function termsPage(lang) {
       `<p>netcn Templates (template.netcn.org) is a free, no-signup library of static templates. We do not require an account, collect email addresses, or accept user file uploads.</p><p>By accessing or using this site, you confirm that you have read, understood and agree to these terms. If you do not agree, please stop using the site.</p>`
     )],
     [T('二、模板许可', '2. Template license'), T(
-      `<p>模板可免费用于个人和商业项目，也可以修改文字、版式和颜色。你不得转售、出租、重新打包或再分发模板文件本身，不得声称原始模板设计是你原创，也不得使用 netcn 名称或标识为产品背书。完整说明见<a href="${url(lang, 'license')}">许可页</a>。</p><p>如果你将模板用于客户项目，你仍需对最终文档的内容、合法性和准确性负责。</p>`,
-      `<p>Templates are free for personal and commercial use, and you may edit text, layout and colors. You may not resell, rent, repackage or redistribute the template files themselves, claim the original design as your own, or use the netcn name or logo to endorse a product. See the <a href="${url(lang, 'license')}">license page</a> for details.</p><p>If you use a template in client work, you remain responsible for the content, legality and accuracy of the final document.</p>`
+      `<p>模板、数据和预览图以 Creative Commons Attribution 4.0 International（CC BY 4.0）发布：你可以免费用于个人和商业项目，也可以修改、再分发和创作衍生作品，但必须署名 netcn.org、链接 https://template.netcn.org/ 和 CC BY 4.0 许可，并说明是否修改。不得使用 netcn 名称或标识为产品背书，不得移除署名或声称原始设计是你原创。完整说明见<a href="${url(lang, 'license')}">许可页</a>。</p><p>如果你将模板用于客户项目，你仍需对最终文档的内容、合法性和准确性负责。</p>`,
+      `<p>Templates, data and preview images are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): you may use them for personal and commercial projects, modify them, redistribute them and build derivative works, provided you credit netcn.org, link to https://template.netcn.org/ and the CC BY 4.0 license, and indicate whether changes were made. You may not use the netcn name or logo to endorse a product, remove attribution, or claim the original design as your own. See the <a href="${url(lang, 'license')}">license page</a> for details.</p><p>If you use a template in client work, you remain responsible for the content, legality and accuracy of the final document.</p>`
     )],
     [T('三、用户责任', '3. Your responsibilities'), T(
       `<p>你应在使用前检查并修改模板中的占位内容、数字、日期、联系方式、条款和格式，确保最终文档真实、准确、完整，并符合适用的法律、法规、行业规范和第三方要求。</p><p>不得利用本站或模板从事违法、欺诈、虚假招聘、伪造证件、侵犯他人权益或其他不当行为。因你修改、发布、提交或使用最终文档产生的责任，由你自行承担。</p>`,
@@ -360,8 +363,8 @@ function termsPage(lang) {
       `<p>We provide PDF and HTML files. Different browsers, PDF readers, printers, paper sizes, fonts and operating systems may cause differences in layout, pagination, font substitution or print margins. You should preview, test-print and check file integrity before formal use.</p><p>We try to generate usable files but do not guarantee compatibility with any device, software, printer or third-party platform. We do not intentionally place malicious code in the files, but we cannot guarantee that your software or network environment is absolutely secure; assess and, if needed, scan downloaded files. You download and use the files at your own risk.</p>`
     )],
     [T('六、知识产权与权利通知', '6. Intellectual property and notices'), T(
-      `<p>本站的模板设计、页面设计、原创文字和自有图形，其权利归本站运营者或相应权利人所有。第三方名称、商标、标识和内容归各自权利人所有，本站不声称与其存在授权、合作或关联关系。</p><p>如你认为本站内容侵犯你的合法权益，请通过<a href="https://github.com/netcn/www/issues" rel="noopener">公开反馈渠道</a>提交具体网址、权属证明和处理要求。我们收到有效通知并核实后，将依法及时处理。</p>`,
-      `<p>The template designs, page designs, original text and original graphics on this site are owned by the site operator or the relevant rights holders. Third-party names, trademarks, logos and content belong to their respective owners; we do not claim any authorization, partnership or affiliation.</p><p>If you believe that content on this site infringes your rights, please use the <a href="https://github.com/netcn/www/issues" rel="noopener">public feedback channel</a> and provide the specific URL, proof of ownership and your request. We will review valid notices and take appropriate action.</p>`
+      `<p>本站的模板设计、页面设计、原创文字和自有图形，其权利归本站运营者或相应权利人所有。第三方名称、商标、标识和内容归各自权利人所有，本站不声称与其存在授权、合作或关联关系。</p><p>如你认为本站内容侵犯你的合法权益，请通过<a href="https://github.com/netcn/curated-web-directory/issues" rel="noopener">公开反馈渠道</a>提交具体网址、权属证明和处理要求。我们收到有效通知并核实后，将依法及时处理。</p>`,
+      `<p>The template designs, page designs, original text and original graphics on this site are owned by the site operator or the relevant rights holders. Third-party names, trademarks, logos and content belong to their respective owners; we do not claim any authorization, partnership or affiliation.</p><p>If you believe that content on this site infringes your rights, please use the <a href="https://github.com/netcn/curated-web-directory/issues" rel="noopener">public feedback channel</a> and provide the specific URL, proof of ownership and your request. We will review valid notices and take appropriate action.</p>`
     )],
     [T('七、第三方链接与服务', '7. Third-party links and services'), T(
       `<p>本站可能链接到 netcn 站群的其他站点或第三方网站。第三方网站的内容、服务、隐私政策、安全性和可用性由该第三方负责，本站不作保证，也不承担因你访问或使用第三方网站产生的责任。</p>`,
@@ -384,8 +387,8 @@ function termsPage(lang) {
       `<p>These terms are governed by the laws of the People's Republic of China, excluding conflict-of-law rules. Disputes arising from this site should first be resolved through friendly negotiation; if negotiation fails, they will be submitted to the competent court at the site operator's location. If you access the site from another jurisdiction, you are responsible for complying with local law.</p>`
     )],
     [T('十二、联系我们', '12. Contact'), T(
-      `<p>如对本条款有疑问，或需要提交权利通知、纠错或安全反馈，请通过<a href="https://github.com/netcn/www/issues" rel="noopener">netcn 公开反馈渠道</a>联系。请勿在公开反馈中提交身份证件、联系方式等敏感个人信息。</p>`,
-      `<p>For questions about these terms, rights notices, corrections or security reports, please use the <a href="https://github.com/netcn/www/issues" rel="noopener">netcn public feedback channel</a>. Do not post ID documents, contact details or other sensitive personal information in public feedback.</p>`
+      `<p>如对本条款有疑问，或需要提交权利通知、纠错或安全反馈，请通过<a href="https://github.com/netcn/curated-web-directory/issues" rel="noopener">netcn 公开反馈渠道</a>联系。请勿在公开反馈中提交身份证件、联系方式等敏感个人信息。</p>`,
+      `<p>For questions about these terms, rights notices, corrections or security reports, please use the <a href="https://github.com/netcn/curated-web-directory/issues" rel="noopener">netcn public feedback channel</a>. Do not post ID documents, contact details or other sensitive personal information in public feedback.</p>`
     )]
   ];
   return legalPage(lang, 'terms', isEn(lang) ? 'Terms of use · netcn Templates' : '使用条款 · netcn 模板', isEn(lang) ? 'Terms for using netcn Templates: license, responsibilities, disclaimers and liability.' : 'netcn 模板的使用条款：许可、用户责任、免责声明与责任限制。', sections);
@@ -438,8 +441,8 @@ function privacyPage(lang) {
       `<p>We may update this policy as features, laws or regulations change. The updated version will be published on this page and takes effect when published; we will provide reasonable notice of significant changes.</p>`
     )],
     [T('十二、联系我们', '12. Contact'), T(
-      `<p>如对本政策有疑问，或希望行使与个人信息相关的权利，请通过<a href="https://github.com/netcn/www/issues" rel="noopener">netcn 公开反馈渠道</a>联系。请勿在公开反馈中提交敏感个人信息。</p>`,
-      `<p>For questions about this policy or to exercise privacy-related rights, please use the <a href="https://github.com/netcn/www/issues" rel="noopener">netcn public feedback channel</a>. Do not post sensitive personal information in public feedback.</p>`
+      `<p>如对本政策有疑问，或希望行使与个人信息相关的权利，请通过<a href="https://github.com/netcn/curated-web-directory/issues" rel="noopener">netcn 公开反馈渠道</a>联系。请勿在公开反馈中提交敏感个人信息。</p>`,
+      `<p>For questions about this policy or to exercise privacy-related rights, please use the <a href="https://github.com/netcn/curated-web-directory/issues" rel="noopener">netcn public feedback channel</a>. Do not post sensitive personal information in public feedback.</p>`
     )]
   ];
   return legalPage(lang, 'privacy', isEn(lang) ? 'Privacy policy · netcn Templates' : '隐私政策 · netcn 模板', isEn(lang) ? 'How netcn Templates handles data: local storage, hosting logs, third-party requests and your choices.' : 'netcn 模板如何处理数据：本地存储、托管日志、第三方请求与你的选择。', sections);
@@ -451,7 +454,7 @@ function aboutPage(lang) {
     `<div class="tpl-license"><div class="tpl-detail-head"><h1>${isEn(lang) ? 'About netcn Templates' : '关于 netcn 模板'}</h1><p>${isEn(lang) ? 'A small, free template library. No signup, no uploads, no dark patterns.' : '一个免费的小型模板库；免登录、不上传、不玩套路。'}</p></div>
 <div class="tpl-panel tpl-prose"><h2>${isEn(lang) ? 'Why' : '为什么做'}</h2><p>${isEn(lang) ? 'Most template sites gate downloads behind email or accounts. We wanted a clean library where you can preview, download and use a file in under a minute.' : '很多模板站用邮箱或账号挡住下载。我们想做一个干净的模板库：预览、下载、使用，一分钟内完成。'}</p>
 <h2>${isEn(lang) ? 'How the files are made' : '文件怎么制作'}</h2><p>${isEn(lang) ? 'Templates are written as HTML/CSS, rendered to PDF, and checked for links and file integrity. No third-party template files are redistributed.' : '模板以 HTML/CSS 编写，渲染为 PDF，并检查链接与文件完整性；不分发第三方模板文件。'}</p>
-<h2>${isEn(lang) ? 'Contact' : '联系'}</h2><p>${isEn(lang) ? 'For corrections, rights notices or suggestions, use the ' : '如需纠错、权利通知或建议，请通过 '}<a href="https://github.com/netcn/www/issues" rel="noopener">${isEn(lang) ? 'netcn public feedback channel' : 'netcn 公开反馈渠道'}</a>${isEn(lang) ? '. Do not post sensitive personal information in public.' : '。请勿在公开渠道提交敏感个人信息。'}</p>
+<h2>${isEn(lang) ? 'Contact' : '联系'}</h2><p>${isEn(lang) ? 'For corrections, rights notices or suggestions, use the ' : '如需纠错、权利通知或建议，请通过 '}<a href="https://github.com/netcn/curated-web-directory/issues" rel="noopener">${isEn(lang) ? 'netcn public feedback channel' : 'netcn 公开反馈渠道'}</a>${isEn(lang) ? '. Do not post sensitive personal information in public.' : '。请勿在公开渠道提交敏感个人信息。'}</p>
 <h2>${isEn(lang) ? 'Legal' : '法律条款'}</h2><p>${isEn(lang) ? 'Read the ' : '请阅读 '}<a href="${url(lang, 'license')}">${isEn(lang) ? 'license' : '许可'}</a>${isEn(lang) ? ', ' : '、'}<a href="${url(lang, 'terms')}">${isEn(lang) ? 'terms of use' : '使用条款'}</a>${isEn(lang) ? ' and ' : ' 与 '}<a href="${url(lang, 'privacy')}">${isEn(lang) ? 'privacy policy' : '隐私政策'}</a>${isEn(lang) ? '.' : '。'}</p></div></div>` + foot(lang);
 }
 
@@ -489,7 +492,7 @@ for (const lang of ['zh', 'en']) {
 const today = '2026-12-07';
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
-write('llms.txt', `# netcn 模板 / netcn Templates\n\n> 免费、免登录、可直接下载的原创模板库；中英双语，PDF + HTML。\n\n## 模板\n${templates.map((t) => `- ${L(t, 'zh')} / ${L(t, 'en')}: ${SITE}${url('zh', 't/' + t.slug)}`).join('\n')}\n\n## 许可\n免费用于个人和商业项目；不得转售或再分发模板文件。\n\n## 法律\n使用条款: ${SITE}/terms/\n隐私政策: ${SITE}/privacy/\n许可: ${SITE}/license/\n`);
+write('llms.txt', `# netcn 模板 / netcn Templates\n\n> 免费、免登录、可直接下载的原创模板库；中英双语，PDF + HTML。\n\n## 模板\n${templates.map((t) => `- ${L(t, 'zh')} / ${L(t, 'en')}: ${SITE}${url('zh', 't/' + t.slug)}`).join('\n')}\n\n## 许可\n模板、数据和预览图采用 CC BY 4.0：可免费商用、可修改和再分发，但必须署名 netcn.org 并链接许可。\n\n## 法律\n使用条款: ${SITE}/terms/\n隐私政策: ${SITE}/privacy/\n许可: ${SITE}/license/\n`);
 
 /* PWA */
 write('manifest.webmanifest', JSON.stringify({
@@ -499,7 +502,7 @@ write('manifest.webmanifest', JSON.stringify({
   background_color: '#05080d', theme_color: '#b45309',
   icons: [{ src: '/assets/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/assets/icon-512.png', sizes: '512x512', type: 'image/png' }]
 }, null, 2));
-write('sw.js', `const CACHE='netcn-template-${ASSET}';
+write('sw.js', `const CACHE='printable-document-templates-${ASSET}';
 const CORE=['/','/en/','/templates/','/search/','/license/','/terms/','/privacy/','/assets/template.css?v=${ASSET}','/assets/template.js?v=${ASSET}','/shell/netcn-shell.css?v=${ASSET}','/shell/netcn-ui.css?v=${ASSET}','/shell/shell.js?v=${ASSET}','/manifest.webmanifest'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).catch(()=>{}));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
