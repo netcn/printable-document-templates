@@ -36,7 +36,7 @@ for (const f of pages) {
     else titles.set(key, rel);
   }
   if (!/<meta name="description" content="[^"]+"/.test(s)) errors.push(`${rel}: missing description`);
-  if (!/<link rel="canonical" href="https:\/\/template\.netcn\.org/.test(s)) errors.push(`${rel}: bad canonical`);
+  if (!/<link rel="canonical" href="https:\/\/tpl\.netcn\.org/.test(s)) errors.push(`${rel}: bad canonical`);
   if (!/hreflang="zh-CN"/.test(s) || !/hreflang="en"/.test(s)) errors.push(`${rel}: missing hreflang`);
   if (/\b(undefined|NaN|\[object Object\])\b/.test(s)) errors.push(`${rel}: contains undefined/NaN`);
   for (const m of s.matchAll(/(?:href|src)="([^"]+)"/g)) {
@@ -54,7 +54,7 @@ for (const f of pages) {
   }
 }
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-for (const m of sitemap.matchAll(/<loc>https:\/\/template\.netcn\.org([^<]*)<\/loc>/g)) {
+for (const m of sitemap.matchAll(/<loc>https:\/\/tpl\.netcn\.org([^<]*)<\/loc>/g)) {
   if (!existsForUrl(m[1] || '/')) errors.push(`sitemap: missing page ${m[1]}`);
 }
 console.log(JSON.stringify({ pages: pages.length, titles: titles.size, warnings, errors }, null, 2));

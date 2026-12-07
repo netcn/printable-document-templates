@@ -23,7 +23,7 @@ selling copies and derivative works. You must:
 
 Attribution example:
 
-> Based on netcn Templates (https://template.netcn.org/), licensed under
+> Based on netcn Templates (https://tpl.netcn.org/), licensed under
 > CC BY 4.0. Changes were made.
 
 Attribution is required for code as well. A reasonable manner for source code
