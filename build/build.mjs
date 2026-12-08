@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const BUILD_DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(BUILD_DIR, '..');
 const SITE = 'https://tpl.netcn.org';
-const ASSET = '20261207t5';
+const ASSET = '20261208f1';
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', p), 'utf8'));
 const categories = read('categories.json').categories;
 const templates = read('templates.json').templates;
