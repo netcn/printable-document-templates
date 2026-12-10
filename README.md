@@ -1,9 +1,9 @@
-# Printable Document Templates
+# netcn Resources (素材库)
 
-Source for [tpl.netcn.org](https://tpl.netcn.org/), a free bilingual
-library of printable document templates. Eight templates: resumes, meeting
-notes, weekly report, monthly budget, timetable, moving checklist and packing
-list.
+Source for [res.netcn.org](https://res.netcn.org/), a free bilingual
+resource library. Current content line: printable document templates —
+eight templates: resumes, meeting notes, weekly report, monthly budget,
+timetable, moving checklist and packing list. Fonts and icons follow.
 
 ## Structure
 
@@ -32,5 +32,5 @@ there is no signup, email gate or upload.
   code (HTML/CSS/JS, build scripts): CC BY 4.0.
 
 Commercial use, modification and redistribution are allowed with credit to
-**netcn.org**, a link to <https://tpl.netcn.org/> and the CC BY 4.0
+**netcn.org**, a link to <https://res.netcn.org/> and the CC BY 4.0
 license. See `LICENSING.md` and `LICENSE.txt`.

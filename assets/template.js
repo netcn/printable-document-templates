@@ -1,4 +1,4 @@
-/* netcn 模板 · 页面交互：搜索 + 语言 URL 切换 */
+/* netcn 素材库 · 页面交互：搜索 + 语言 URL 切换 */
 (function () {
   'use strict';
 

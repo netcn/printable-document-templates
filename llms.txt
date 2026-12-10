@@ -1,21 +1,21 @@
-# netcn 模板 / netcn Templates
+# netcn 素材库 / netcn Resources
 
-> 免费、免登录、可直接下载的原创模板库；中英双语，PDF + HTML。
+> 免费、免登录、可直接下载的原创素材库；当前内容线为模板，中英双语，PDF + HTML。
 
 ## 模板
-- 简约简历 / Simple Resume: https://tpl.netcn.org/t/simple-resume/
-- 英文简历 / English Resume: https://tpl.netcn.org/t/english-resume/
-- 会议纪要 / Meeting Notes: https://tpl.netcn.org/t/meeting-notes/
-- 周报 / Weekly Report: https://tpl.netcn.org/t/weekly-report/
-- 月度预算 / Monthly Budget: https://tpl.netcn.org/t/monthly-budget/
-- 课程表 / Class Timetable: https://tpl.netcn.org/t/timetable/
-- 搬家清单 / Moving Checklist: https://tpl.netcn.org/t/moving-checklist/
-- 旅行打包清单 / Packing List: https://tpl.netcn.org/t/packing-list/
+- 简约简历 / Simple Resume: https://res.netcn.org/t/simple-resume/
+- 英文简历 / English Resume: https://res.netcn.org/t/english-resume/
+- 会议纪要 / Meeting Notes: https://res.netcn.org/t/meeting-notes/
+- 周报 / Weekly Report: https://res.netcn.org/t/weekly-report/
+- 月度预算 / Monthly Budget: https://res.netcn.org/t/monthly-budget/
+- 课程表 / Class Timetable: https://res.netcn.org/t/timetable/
+- 搬家清单 / Moving Checklist: https://res.netcn.org/t/moving-checklist/
+- 旅行打包清单 / Packing List: https://res.netcn.org/t/packing-list/
 
 ## 许可
 模板、数据、预览图与源代码均采用 CC BY 4.0：可免费商用、可修改和再分发，但必须署名 netcn.org 并链接许可。
 
 ## 法律
-使用条款: https://tpl.netcn.org/terms/
-隐私政策: https://tpl.netcn.org/privacy/
-许可: https://tpl.netcn.org/license/
+使用条款: https://res.netcn.org/terms/
+隐私政策: https://res.netcn.org/privacy/
+许可: https://res.netcn.org/license/
