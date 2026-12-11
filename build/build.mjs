@@ -5,7 +5,9 @@ import { fileURLToPath } from 'node:url';
 const BUILD_DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(BUILD_DIR, '..');
 const SITE = 'https://res.netcn.org';
-const ASSET = '20261210a1';
+/* 版本常量唯一源：core/sites.json（批次 1 收编；改版本只改 sites.json） */
+const SITE_CFG = JSON.parse(fs.readFileSync(path.resolve(ROOT, '../core/sites.json'), 'utf8'));
+const ASSET = SITE_CFG.version;
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', p), 'utf8'));
 const categories = read('categories.json').categories;
 const templates = read('templates.json').templates;
