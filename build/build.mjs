@@ -47,14 +47,14 @@ function fmtSize(n) {
 function labels(lang) {
   return isEn(lang) ? {
     site: 'Resources', tagline: 'Free resources. Download. Use.',
-    nav: [['/', 'nav', 'Nav'], ['https://ask.netcn.org/', 'ask', 'Science Q&A'], ['https://quiz.netcn.org/', 'quiz', 'Brain Teasers'], ['https://tools.netcn.org/', 'tools', 'Tools'], ['/en/', 'template', 'Resources'], ['https://sky.netcn.org/', 'sky', 'Sky Watch'], ['https://game.netcn.org/', 'game', 'Games']],
+    nav: [['/', 'nav', 'Nav'], ['https://ask.netcn.org/', 'ask', 'Science Q&A'], ['https://quiz.netcn.org/', 'quiz', 'Brain Teasers'], ['https://tools.netcn.org/', 'tools', 'Tools'], ['/en/', 'res', 'Resources'], ['https://sky.netcn.org/', 'sky', 'Sky Watch'], ['https://game.netcn.org/', 'game', 'Games']],
     search: 'Search templates…', home: 'Home', all: 'All templates', license: 'License', about: 'About',
     terms: 'Terms', privacy: 'Privacy', legal: 'Legal',
     download: 'Download', quick: 'Quick download', preview: 'Preview', related: 'Related templates',
     free: 'Free · no signup', bilingual: 'Bilingual', print: 'Print-ready'
   } : {
     site: '素材库', tagline: '免费素材，直接下载，马上能用。',
-    nav: [['/', 'nav', '导航'], ['https://ask.netcn.org/', 'ask', '科学问答'], ['https://quiz.netcn.org/', 'quiz', '头脑体操'], ['https://tools.netcn.org/', 'tools', '工具箱'], ['/', 'template', '素材库'], ['https://sky.netcn.org/', 'sky', '火烧云'], ['https://game.netcn.org/', 'game', '玩游戏']],
+    nav: [['/', 'nav', '导航'], ['https://ask.netcn.org/', 'ask', '科学问答'], ['https://quiz.netcn.org/', 'quiz', '头脑体操'], ['https://tools.netcn.org/', 'tools', '工具箱'], ['/', 'res', '素材库'], ['https://sky.netcn.org/', 'sky', '火烧云'], ['https://game.netcn.org/', 'game', '玩游戏']],
     search: '搜索模板，如 简历、发票、计划表…', home: '首页', all: '全部模板', license: '许可', about: '关于',
     terms: '使用条款', privacy: '隐私政策', legal: '法律条款',
     download: '下载', quick: '直接下载', preview: '预览', related: '相关模板',
@@ -63,7 +63,7 @@ function labels(lang) {
 }
 function shell(lang) {
   const t = labels(lang);
-  const isSelf = (k) => k === 'template' ? ' aria-current="page"' : '';
+  const isSelf = (k) => k === 'res' ? ' aria-current="page"' : '';
   const nav = t.nav.map(([href, k, text]) => `<a href="${href}" data-nc-to="${k}"${isSelf(k)}>${esc(text)}</a>`).join('');
   return `<nav class="nc-shell" aria-label="${isEn(lang) ? 'netcn sites' : 'netcn 站点'}">
 <a class="nc-brand" href="${url(lang)}" aria-label="${isEn(lang) ? 'Home' : '返回首页'}"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">${isEn(lang) ? 'Resources' : '素材库'}</span></a>
@@ -74,7 +74,7 @@ function shell(lang) {
 }
 function footer(lang) {
   const t = labels(lang);
-  const links = t.nav.map(([href, k, text]) => `<a href="${href}" data-nc-to="${k}"${k === 'template' ? ' aria-current="page"' : ''}>${esc(text)}</a>`).join('');
+  const links = t.nav.map(([href, k, text]) => `<a href="${href}" data-nc-to="${k}"${k === 'res' ? ' aria-current="page"' : ''}>${esc(text)}</a>`).join('');
   return `<footer class="nc-foot"><nav class="nc-foot-nav" aria-label="${isEn(lang) ? 'netcn sites' : 'netcn 站点'}">${links}</nav>
 <span class="nc-foot-note">CC BY 4.0 · netcn.org</span>
 <span class="tpl-foot-legal"><a href="${url(lang, 'license')}">${t.license}</a><a href="${url(lang, 'terms')}">${t.terms}</a><a href="${url(lang, 'privacy')}">${t.privacy}</a><a class="nc-foot-legal" href="https://netcn.org/disclaimer/">${isEn(lang) ? 'Disclaimer' : '免责声明'}</a></span>
@@ -106,10 +106,10 @@ function head(lang, pagePath, title, desc, jsonld = []) {
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/shell/netcn-shell.css?v=${ASSET}">
 <link rel="stylesheet" href="/shell/netcn-ui.css?v=${ASSET}">
-<link rel="stylesheet" href="/assets/template.css?v=${ASSET}">
+<link rel="stylesheet" href="/assets/res.css?v=${ASSET}">
 <script>try{localStorage.setItem('lang','${lang}');document.cookie='ncn_lang=${lang}; path=/; max-age=31536000; samesite=lax';}catch(e){}</script>
 <script src="/shell/shell.js?v=${ASSET}" defer></script>
-<script src="/assets/template.js?v=${ASSET}" defer></script>
+<script src="/assets/res.js?v=${ASSET}" defer></script>
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>
 </head>
 <body class="tpl-page">
@@ -505,7 +505,7 @@ write('manifest.webmanifest', JSON.stringify({
   icons: [{ src: '/assets/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/assets/icon-512.png', sizes: '512x512', type: 'image/png' }]
 }, null, 2));
 write('sw.js', `const CACHE='free-resources-${ASSET}';
-const CORE=['/','/en/','/templates/','/search/','/license/','/terms/','/privacy/','/assets/template.css?v=${ASSET}','/assets/template.js?v=${ASSET}','/shell/netcn-shell.css?v=${ASSET}','/shell/netcn-ui.css?v=${ASSET}','/shell/shell.js?v=${ASSET}','/manifest.webmanifest'];
+const CORE=['/','/en/','/templates/','/search/','/license/','/terms/','/privacy/','/assets/res.css?v=${ASSET}','/assets/res.js?v=${ASSET}','/shell/netcn-shell.css?v=${ASSET}','/shell/netcn-ui.css?v=${ASSET}','/shell/shell.js?v=${ASSET}','/manifest.webmanifest'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).catch(()=>{}));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{const copy=res.clone();caches.open(CACHE).then(c=>c.put(e.request,copy)).catch(()=>{});return res;}).catch(()=>caches.match('/offline.html'))));});
